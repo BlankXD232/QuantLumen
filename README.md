@@ -49,4 +49,7 @@ The analytical pipeline avoids standard Python slowness by leveraging advanced o
 
 ---
 
-*Note: This repository hosts the foundational architecture blueprint and interface layouts for the QuantLumen platform. For custom API integrations or specific data module configurations, please reach out via DM on X.*
+*Note: This repository hosts the foundational architecture blueprint and interface layouts for the QuantLumen platform. For custom API integrations or specific data module configurations, please reach out via DM:*
+
+📱 **X (Twitter):** [@Blank_06o](https://x.com/Blank_06o)  
+💼 **LinkedIn:** [Md. Tawsif](https://www.linkedin.com/in/md-tawsif-b3a79939b/)
